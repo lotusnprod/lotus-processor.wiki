@@ -42,7 +42,11 @@ make docker-build
 make docker-bash
 ```
 
-This will bring you to a container that will already have all the dependencies installed so you can run your commands in it.
+The `docker-build` and `docker-bash` commands were initially made for our CI integration, 
+and may be useful if you want to use our custom docker environment.
+The advantage is that you are sure to have the right versions of everything in your image, 
+as it can sometimes be difficult to reproduce other people's environments.
+
 
 ## Programs dependency graph
 
