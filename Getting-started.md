@@ -16,6 +16,17 @@ Before getting started, you need:
 git clone git@github.com:lotusnprod/lotus-processor.git <directory>
 cd <directory>
 ```
+### Conda environment
+
+An [environment.yml](https://github.com/lotusnprod/lotus-processor/blob/main/environment.yml) file is provided and should allow recreating a working env from the project without being too restrictive on the versions to install.
+Install it by running the following lines in the home directory:
+
+```
+source ~/anaconda3/etc/profile.d/conda.sh # If your environment is not directly sourced by your default bash
+conda env create -f environment.yml
+conda activate lotus_env
+bash environment_non_conda.sh
+```
 
 ### Having the data in a different place
 
