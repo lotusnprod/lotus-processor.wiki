@@ -5,7 +5,7 @@ Before getting started, you need:
 - R
 - Python
 - Java >= 15
-- Git (this should not really be a problem if you are reading this...)
+- Git
 - Conda
 
 # Programs use
