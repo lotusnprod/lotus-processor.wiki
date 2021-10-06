@@ -19,7 +19,7 @@ Rscript 1_gathering/db/manual/standardizing.R <path_to_your_file>
 Finally, you can process it in order to improve the quality of your data and add additional metadata required within Wikidata.
 ```
 # cd .. (if you continue directly from the previous step)
-make MODE=manual manual-entry
+MODE=manual make manual-entry
 ```
 
 You'll then find your Wikidata-ready file in `data/interim/tables_manual/platinum.tsv.gz`. This is the file you will then use as input for the [Wikidata import step](https://github.com/lotusnprod/lotus-wikidata-interact).
