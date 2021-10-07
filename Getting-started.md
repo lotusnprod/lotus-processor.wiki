@@ -13,8 +13,8 @@ Before getting started, you need:
 ## Repository preparation
 
 ```
-git clone git@github.com:lotusnprod/lotus-processor.git <directory>
-cd <directory>
+git clone git@github.com:lotusnprod/lotus-processor.git
+cd lotus-processor
 ```
 ### Conda environment
 
@@ -26,6 +26,8 @@ source ~/anaconda3/etc/profile.d/conda.sh # If your environment is not directly 
 conda env create -f environment.yml
 conda activate lotus_env
 bash environment_non_conda.sh
+Rscript -e "install.packages(c('remotes'))" -e "remotes::install_deps(dependencies = TRUE)" # this is because of latest RCrossref update
+Rscript -e 'remotes::install_github("ropensci/rcrossref")' # this is because of latest RCrossref update
 ```
 
 ### Having the data in a different place
