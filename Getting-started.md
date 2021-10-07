@@ -26,8 +26,7 @@ source ~/anaconda3/etc/profile.d/conda.sh # If your environment is not directly 
 conda env create -f environment.yml
 conda activate lotus_env
 bash environment_non_conda.sh
-Rscript -e "install.packages(c('remotes'))" -e "remotes::install_deps(dependencies = TRUE)" # this is because of latest RCrossref update
-Rscript -e 'remotes::install_github("ropensci/rcrossref")' # this is because of latest RCrossref update
+conda run -n lotus_env Rscript -e 'remotes::install_github("ropensci/rcrossref")'
 ```
 
 ### Having the data in a different place
