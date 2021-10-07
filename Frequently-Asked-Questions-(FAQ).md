@@ -2,6 +2,11 @@
 
 As described in https://github.com/ropensci/rcrossref/issues/218, rcrossref now forces using the polite pool of crossref API. Therefore, you need to follow the procedure to get results. Moreover, you must install the dev version as described since those changes are not taken into account in the CRAN (or Conda) version. The program will work but return empty results.
 
+```
+conda run -n lotus_env Rscript -e "install.packages(c('remotes'))" -e "remotes::install_deps(dependencies = TRUE)"
+conda run -n lotus_env Rscript -e 'remotes::install_github("ropensci/rcrossref")'
+```
+
 # Flowchart
 
 Your flowchart looks very nice! How did you draw it?
