@@ -6,6 +6,10 @@ As described in https://github.com/ropensci/rcrossref/issues/218, rcrossref now 
 conda run -n lotus_env Rscript -e 'remotes::install_github("ropensci/rcrossref")'
 ```
 
+# ClassyfireR not available on CRAN anymore
+
+If you went deep into the details of our scripts, you might have seen we used classsyfireR to obtain Classyfire classification. It is no longer available from CRAN but can be installed from the GitHub repo archive or CRAN archive. It is an *optional* part of the pipeline.
+
 # Flowchart
 
 Your flowchart looks very nice! How did you draw it?
