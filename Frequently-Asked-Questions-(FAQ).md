@@ -36,7 +36,7 @@ If you want to be able to use the [PMID translation](https://github.com/lotusnpr
 
 ## Windows
 
-Sorry, we suggest using a Linux machine instead.
+Sorry, we suggest using a UNIX machine instead.
 
 ## Linux / Mac OS
 
