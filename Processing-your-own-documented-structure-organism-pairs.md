@@ -22,7 +22,7 @@ Finally, you can process it in order to improve the quality of your data and add
 conda run -n lotus_env MODE=manual make manual-entry
 ```
 
-You'll then find your Wikidata-ready file in `data/interim/tables_manual/platinum.tsv.gz`. This is the file you will then use as input for the [Wikidata import step](https://github.com/lotusnprod/lotus-wikidata-interact).
+You'll then find your Wikidata-ready file in `data/interim/tables_manual/4_analyzed/platinum.tsv.gz`. This is the file you will then use as input for the [Wikidata import step](https://github.com/lotusnprod/lotus-wikidata-interact).
 
 
 :warning:
