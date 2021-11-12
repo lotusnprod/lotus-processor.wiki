@@ -30,7 +30,7 @@ make MODE=min lotus-quick
 
 # **Test**
 A brief mode going through the whole process to ensure everything is running smoothly.
-  - Expected runtime: **<10min**
+  - Expected runtime: **<5min**
 
 ✅ We recommend you start with a test before going deeper into the process.
 
