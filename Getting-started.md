@@ -25,8 +25,7 @@ Install it by running the following lines in the home directory:
 source ~/anaconda3/etc/profile.d/conda.sh # If your environment is not directly sourced by your default bash
 conda env create -f environment.yml
 conda activate lotus_env
-bash environment_non_conda.sh
-conda run -n lotus_env Rscript -e 'remotes::install_github("ropensci/rcrossref")'
+Rscript -e 'remotes::install_github("ropensci/rcrossref")'
 ```
 
 ### Having the data in a different place
@@ -47,7 +46,6 @@ The `docker-build` and `docker-bash` commands were initially made for our CI int
 and may be useful if you want to use our custom docker environment.
 The advantage is that you are sure to have the right versions of everything in your image, 
 as it can sometimes be difficult to reproduce other people's environments.
-
 
 ## Programs dependency graph
 

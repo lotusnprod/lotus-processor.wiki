@@ -40,7 +40,7 @@ If you want to be able to use the [PMID translation](https://github.com/lotusnpr
 
 ## Windows
 
-Sorry, we suggest using a UNIX machine instead.
+Sorry, we suggest using a UNIX machine instead. (For example *via* WSL)
 
 ## Linux / Mac OS
 
