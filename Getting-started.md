@@ -47,6 +47,8 @@ and may be useful if you want to use our custom docker environment.
 The advantage is that you are sure to have the right versions of everything in your image, 
 as it can sometimes be difficult to reproduce other people's environments.
 
+You are now ready for the next steps! 
+See more details under [make-commands](https://github.com/lotusnprod/lotus-processor/wiki/Make-commands).
 ## Programs dependency graph
 
 ![dependency graph](https://github.com/lotusnprod/lotus-processor/blob/main/res/flowchart.svg)
