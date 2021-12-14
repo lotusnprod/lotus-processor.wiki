@@ -22,7 +22,7 @@ Finally, you can process it in order to improve the quality of your data and add
 make MODE=manual manual-entry
 ```
 
-You'll then find your Wikidata-ready file in `data/interim/tables_manual/4_analyzed/validated_referenced_structure_organism_pairs.tsv.gz`. This is the file you will then use as input for the [Wikidata import step](https://github.com/lotusnprod/lotus-wikidata-interact).
+You'll then find your Wikidata-ready file in `data/interim/tables_manual/4_analyzed/validated_referenced_structure_organism_pairs.tsv.gz`. This is the file you will then use as input for the [Wikidata import step](https://github.com/lotusnprod/lotus-wikidata-interact/blob/main/uploadLotus/README.md).
 
 :warning:
 **Data quality is of utmost importance**. You are the only one responsible for the initial data quality. If your original referenced pairs are wrong, you will end up with wrong results.
