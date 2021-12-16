@@ -49,6 +49,7 @@ as it can sometimes be difficult to reproduce other people's environments.
 
 You are now ready for the next steps! 
 See more details under [make-commands](https://github.com/lotusnprod/lotus-processor/wiki/Make-commands).
+
 ## Programs dependency graph
 
-![dependency graph](https://github.com/lotusnprod/lotus-processor/blob/main/res/flowchart.svg)
+A program dependency graph is available at https://github.com/lotusnprod/lotus-processor/blob/main/docs/flowchart.mmd. Sadly, GitHub does not support native Mermaid in markdown files. You can simply paste it at https://mermaid.live
