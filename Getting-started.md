@@ -3,8 +3,8 @@
 Before getting started, you need:
 
 - R
-- Python
-- Java >= 15
+- Python 3
+- Java >= 17
 - Git
 - Conda
 
