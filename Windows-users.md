@@ -23,3 +23,8 @@ sudo apt install unzip
 ```
 
 Normally, everything should work in your WSL now!
+
+## Nasty end of lines
+
+Depending on your configuration, you might get into trouble with end of lines.
+In that case, we suggest you to read the [Git documentation on the topic](https://docs.github.com/en/get-started/getting-started-with-git/configuring-git-to-handle-line-endings).
