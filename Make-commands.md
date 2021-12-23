@@ -1,8 +1,6 @@
 Multiple commands are already pre-implemented.
-
 They will allow you to perform a lot of steps in a single time, 
 also avoiding recomputing unnecessary steps.
-
 Globally, we organized the lotus-processor with 4 modes:
 
 # **Full**
