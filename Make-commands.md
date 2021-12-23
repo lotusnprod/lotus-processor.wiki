@@ -45,7 +45,7 @@ The mode that will prepare your own documented structure-organism pairs.
 
 ```
 cd src
-Rscript 1_gathering/db/manual/standardizing.R <path_to_your_file>
+Rscript 1_gathering/db/custom/standardizing.R <path_to_your_file>
 cd ..
 make MODE=custom lotus-bloom
 ```
