@@ -25,7 +25,6 @@ Install it by running the following lines in the home directory:
 source ~/anaconda3/etc/profile.d/conda.sh # If your environment is not directly sourced by your default bash
 conda env create -f environment.yml
 conda activate lotus_env
-Rscript -e 'remotes::install_github("ropensci/rcrossref")'
 ```
 
 ### Having the data in a different place
